@@ -12,7 +12,7 @@ body {
 }
 
 header {
-  background-color: #94c669;
+  background-color: #c66977;
   color: white;
   padding: 1.2rem;
   text-align: center;
@@ -138,7 +138,7 @@ footer {
 }
 
 button {
-  background-color: #94c669;
+  background-color: #923d3d;
   color: white;
   border: none;
   padding: 0.5rem 1rem;
